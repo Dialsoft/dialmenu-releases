@@ -1,0 +1,14 @@
+{
+  "name": "DIALMENU",
+  "description": "Menu tree checker: finds broken links, missing modules and files, and dead ends in the BBS menu tree",
+  "version": "1.0",
+  "tag": "DIALMENU-v1.0",
+  "published": "2026-12-21",
+  "setup": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v1.0/DIALMENU-v1.0-Setup.exe",
+  "setup_size": 200268,
+  "zip": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v1.0/DIALMENU-v1.0.zip",
+  "zip_size": 49896,
+  "release": "https://github.com/Dialsoft/dialmenu-releases/releases/tag/DIALMENU-v1.0",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialmenu-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialmenu-releases/main/INSTALL.TXT"
+}

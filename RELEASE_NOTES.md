@@ -1,0 +1,49 @@
+# DIALMENU release notes
+
+> Menu tree checker: finds broken links, missing modules and files, and dead ends in the BBS menu tree
+>
+> By Marc (Dialsoft) and Claude (Anthropic AI).
+
+Newest first. Each `## vX.Y` section becomes a GitHub release (zip + Setup.exe)
+and is shipped inside the package as DIALMENU.RLN.
+
+## v1.0 (2026-12-21) First release
+
+New
+- Checks the whole BBS menu tree (WGSMENU2.DAT), both the terminal tree
+  and the C/S (Windows client) tree, plus every module definition file.
+- 34 checks in three levels:
+  - Errors: options that go to missing pages or nowhere, duplicate option
+    keys, missing parent pages, module pages whose module isn't installed,
+    file pages whose file is missing, "/GO page" commands to missing pages,
+    a tree with no TOP page, damaged page records, .MDF files with missing
+    DLLs, duplicate module names, missing required modules, and damage in
+    the Btrieve file.
+  - Warnings: pages no caller can reach, disabled modules still on menus,
+    options that loop to their own page, empty menus, missing custom menu
+    screens, options with no description, odd characters, missing .MSG
+    files, overfull text fields.
+  - Notes: /GO-only pages, links to disabled pages, parents that don't
+    list the page, untitled menus, case mismatches, modules no menu uses
+    (the BBS won't load them), replaced modules.
+- Report DIALMENU.HTM: verdict, findings with a fix for each, both menu
+  trees as a color-coded outline (red = error, yellow = warning, blue =
+  note, green = fine), and a module table showing missing DLLs. Tooltips
+  on everything.
+- DIALMENU.TXT: the same findings as plain text, to send for help.
+- Read-only and safe: it reads WGSMENU2.DAT straight from disk with its own
+  Btrieve reader, so it never locks or changes the file and the BBS can stay
+  up. No Btrieve engine, runtimes or registry entries needed.
+- Double-click to run from C:\BBSV10\DIALMENU; finds the BBS folder above it
+  (or C:\BBSV10). Options: another folder or menu file, /NOOPEN for nightly
+  events, /DUMP to list every page, /OUT and /TXT for report names.
+
+Testing
+- 589 checks on the real program: a fake BBS where every check must fire on
+  the page built for it, a clean one where nothing may fire, a stock Major
+  BBS menu tree, a planted broken link, damaged and hostile files, options,
+  and proof that BBS files are unchanged afterward.
+- The Btrieve reader is checked record by record against four real
+  Btrieve 5 and 6 databases, then fed 7,300 damaged copies, all with memory
+  error checking on.
+- The Windows EXE runs under Wine against a fake C:\BBSV10.

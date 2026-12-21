@@ -1,0 +1,86 @@
+DIALMENU v1.0 - menu tree checker for Worldgroup / MBBS v10
+===========================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+Nothing to install. DIALMENU.EXE is a single program that only uses
+files already built into Windows. It only READS your BBS files and never
+changes them, so the BBS can stay up while it runs.
+
+Setup
+  Run DIALMENU-vX.Y-Setup.exe, or copy DIALMENU.EXE into C:\BBSV10\DIALMENU\
+
+Use
+  Double-click DIALMENU.EXE. It reads the menu tree (..\WGSMENU2.DAT) and
+  every module definition file (..\*.MDF and disabled ..\*.DMD), checks
+  them, and opens the report DIALMENU.HTM in your browser. Run it after
+  changing menus or installing or removing modules.
+
+What it checks
+  Errors   options that go to pages that don't exist, options with no
+           destination, two options on one menu with the same key, pages
+           whose parent is missing, module pages whose module isn't
+           installed, file pages whose file is missing, "/GO page" command
+           strings to missing pages, a tree with no TOP page, damaged page
+           records, .MDF files whose DLL is missing, two .MDFs with the same
+           module name, .MDFs that require a module that isn't installed,
+           and damage in the Btrieve file itself.
+  Warnings pages no caller can reach, pages using a disabled module,
+           options that loop back to their own page, empty menus, custom
+           menu screens that are missing, options with no description,
+           odd characters in names and text, missing .MSG files.
+  Notes    pages only reachable with /GO, links to disabled pages, parents
+           that don't list the page, menus with no title, links whose case
+           differs, and installed modules that no menu uses (the BBS won't
+           load those unless they are UNCONDITIONAL).
+  The report explains every finding and how to fix it. Hover over any
+  heading, page name or value in the report for more detail.
+
+Files (all in C:\BBSV10\DIALMENU)
+  DIALMENU.EXE   the program
+  DIALMENU.HTM   the report it writes: findings, both menu trees as an
+                 outline, and a table of every module
+  DIALMENU.TXT   the findings as plain text, to send to someone for help
+
+Optional, from a command prompt
+  DIALMENU C:\BBSV10              check the BBS in another folder
+  DIALMENU D:\backup\WGSMENU2.DAT check a copy of the menu file
+  DIALMENU /OUT file /TXT file    other report file names
+  DIALMENU /NOOPEN                don't open the browser (for nightly events)
+  DIALMENU /DUMP                  also list every page and option on screen
+  Exit code: 0 = no errors, 1 = errors found, 2 = menu file unreadable.
+
+src\DIALMENU.C and src\BTRREAD.C are the source code, kept for the record.
+
+TESTING
+  Every build runs an automatic test suite first (tests/run_tests.sh) and
+  stops if anything fails. It reads four real Btrieve 5 and 6 databases
+  record by record, including a stock Major BBS menu tree; damages them
+  thousands of ways to prove the reader never misreads memory; builds fake
+  BBS folders where every check must fire on the page made to trigger it
+  (and a clean one where nothing may fire); runs 250 damaged menu files
+  through the whole program; and checks that BBS files are byte-for-byte
+  unchanged afterward. The tests run with AddressSanitizer and
+  UndefinedBehaviorSanitizer, which catch memory errors. The Windows EXE
+  is also run under Wine against a fake C:\BBSV10.
+
+SOURCES
+  - MBBS v10 module SDK and Developer's Guide (TheMajorBBS on GitHub,
+    MBBS-v10-module-SDK). inc/MAJORBBS.H "struct mnupag" and
+    "struct pglink" are the layout of WGSMENU2.DAT records, with the page
+    flags (module page, file page, /GO allowed, disabled, top of tree).
+    inc/INTEGROU.H names "Menuing System", the one module with no .MDF.
+    The Developer's Guide chapter "Module Definition Files: .MDF"
+    describes Module name, Requires, Replaces, DLLs, MSGs, UNCONDITIONAL,
+    INTERNAL and .DMD (disabled) files.
+  - The MajorBBS Emulation Project, wbtrv32 (github.com/mbbsemu/wbtrv32,
+    MIT License): the Btrieve 5/6 file format that src\BTRREAD.C reads,
+    and the test databases in tests/fixtures.
+  - Novell, "NetWare 4.11: Btrieve Installation and Operation", p. 261
+    (the gap Btrieve 6 leaves before PAT page 31).
+  - Microsoft Learn, for the Win32 calls used.
+
+CREDITS
+  By Marc (Dialsoft) and Claude (Anthropic AI).
+  Idea, direction and testing on a live board by Marc; code, tests and
+  research by Claude. Btrieve file format knowledge from The MajorBBS
+  Emulation Project (MIT License).
