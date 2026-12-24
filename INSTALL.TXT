@@ -1,4 +1,4 @@
-DIALMENU v2.0.13 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.0.14 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -29,6 +29,7 @@ What callers see, live
 
 Turn modules on or off
   Press On or off above the list of modules (Ctrl+T), with the BBS shut down.
+  The bar at the bottom shows how many are active and how many inactive.
   It works at once, without Save. DIALMENU warns first when menus or other
   modules still need the module. It does what the BBS's own WGSDMOD does:
   it renames the module's .MDF file to .DMD, or back.

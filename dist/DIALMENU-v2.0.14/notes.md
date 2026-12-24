@@ -1,4 +1,10 @@
 
+- The bar at the bottom of the window shows how many modules are active and
+  how many are inactive, and follows every switch. Click it to turn modules
+  on or off.
+
+## v2.0.13 (2026-12-24) Clear revision numbers and a new installer
+
 New
 - Every build now has a number of its own. The third number is the revision,
   and it goes up by one with each installer that is handed out. You see the

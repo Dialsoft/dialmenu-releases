@@ -7,6 +7,12 @@
 Newest first. Versions are X.Y.Z: Z is the revision, one higher for every build
 that is handed out. These notes are shipped inside the package as DIALMENU.RLN.
 
+## v2.0.14 (2026-12-24) Module count in the footer bar
+
+- The bar at the bottom of the window shows how many modules are active and
+  how many are inactive, and follows every switch. Click it to turn modules
+  on or off.
+
 ## v2.0.13 (2026-12-24) Clear revision numbers and a new installer
 
 New
