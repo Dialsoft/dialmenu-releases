@@ -1,4 +1,4 @@
-DIALMENU v2.0 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.0.13 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -7,7 +7,7 @@ tree of the BBS and checks it. Early copies of v2.0 had a separate editor,
 DIALEDIT.EXE; it is now part of DIALMENU, and the installer removes it.
 
 Setup
-  Run DIALMENU-vX.Y-Setup.exe, or unzip everything into
+  Run DIALMENU-vX.Y.Z-Setup.exe, or unzip everything into
   C:\BBSV10\DIALMENU\
   The installer also puts DIALMENU on the desktop and makes a Dialsoft group
   in the Start menu with DIALMENU, its manual and the uninstaller.

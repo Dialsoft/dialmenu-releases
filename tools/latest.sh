@@ -6,7 +6,7 @@
 # and to send its download buttons to the newest file. Run by publish.yml
 # after the GitHub releases exist, so every link in the file already works.
 #
-# The newest version is the highest dist/DIALMENU-v<X.Y> folder (version sort,
+# The newest version is the highest dist/DIALMENU-v<X.Y.Z> folder (version sort,
 # so v0.16 beats v0.9). The date comes from that version's heading in
 # RELEASE_NOTES.md ("## v0.16 (2026-12-20) ..."), the description from its
 # first "> " line.
