@@ -75,7 +75,9 @@ Testing
   BBS runs. A program holding the file is named, closed and the save carries
   on. Windows' own list of which programs have a file open was played by a
   stand-in.
-- 48 checks on what DIALMENU may close and leave running, with real processes.
+- 100 and more checks on what DIALMENU may close, with real processes, and
+  that it closes everything it opens: after every way a save, a restore or a
+  load can end, no file, database engine or handle stays open.
 - A full update from a test server, and a refused update when the download is
   not the published file.
 - The save with the real database engine, closing it, and the update have not
