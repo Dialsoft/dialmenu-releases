@@ -11,9 +11,12 @@ New
   - Renaming or deleting a page brings every menu option along.
   - Undo and redo, up to 200 changes. Search, and tooltips on everything.
   - Problems are listed as you work; double-click one to go to it.
-- Saving is careful: it refuses while the BBS runs, makes a checked backup,
-  writes only the pages you changed through the BBS's own database engine,
-  reads everything back, and restores the old file if anything is off.
+- Saving is careful: it refuses while the BBS runs, writes only the pages you
+  changed through the BBS's own database engine, reads everything back, and
+  restores the old file if anything is off.
+- Revisions: DIALEDIT keeps WGSMENU2.DAT as a numbered copy in
+  DIALMENU\REVISIONS when you open it, before any editing, and before each
+  save. File, Revisions lists them and brings any of them back.
 - A manual for DIALEDIT (PDF, F1 in the program).
 
 Good to know
@@ -28,5 +31,5 @@ Testing
   the engine can fail during a save (the file must come back byte for byte),
   3,000 random edits and 400 damaged files, with memory error checking on.
 - DIALEDIT.EXE operated by keyboard under Wine: add a page, save, compare
-  the backup, check the result with DIALMENU, and refuse while the BBS runs.
+  the revisions, check the result with DIALMENU, and refuse while the BBS runs.
 

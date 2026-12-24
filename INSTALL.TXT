@@ -17,8 +17,9 @@ Edit the menu tree (DIALEDIT)
   Shut the BBS down and double-click DIALEDIT.EXE. The tree is on the left;
   the selected page is on the right, where every field can be changed. Drag
   pages from menu to menu. Problems show at the bottom as you work. Nothing
-  is written until you press Save. DIALEDIT then makes a backup in
-  DIALMENU\BACKUP, writes through the BBS's own database engine, reads
+  is written until you press Save. DIALEDIT keeps a numbered copy of the
+  tree in DIALMENU\REVISIONS when you open it and before each save (File,
+  Revisions brings one back). It writes through the BBS's own database engine, reads
   everything back, and restores the old file if anything is not right.
   DIALEDIT-Manual.pdf (or F1) explains every field and command.
 
@@ -53,7 +54,7 @@ Files (all in C:\BBSV10\DIALMENU)
   DIALEDIT-Manual.pdf   its manual
   DIALEDIT.LOG   what DIALEDIT changed and when
   DIALEDIT.INI   its settings
-  BACKUP\        the menu tree as it was before each save
+  REVISIONS\     numbered copies of WGSMENU2.DAT: R0001 is the original
   DIALMENU.EXE   the checker
   DIALMENU.HTM   the report it writes: findings, both menu trees as an
                  outline, and a table of every module
