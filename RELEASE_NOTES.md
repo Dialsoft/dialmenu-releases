@@ -7,6 +7,14 @@
 Newest first. Versions are X.Y.Z: Z is the revision, one higher for every build
 that is handed out. These notes are shipped inside the package as DIALMENU.RLN.
 
+## v2.0.16 (2026-12-24) Tested on real Windows
+
+- Fixed: after a switch in the modules window, Backspace and Ctrl+A did not
+  reach the search box, so a new search was added to the old one.
+- DIALMENU was operated on real Windows for the first time (Windows Server
+  2025): the marks, a new page and a save, with a stand-in for the database
+  engine. That is how this fault was found.
+
 ## v2.0.15 (2026-12-24) Marks what must stay on
 
 New

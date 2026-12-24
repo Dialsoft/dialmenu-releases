@@ -1,4 +1,12 @@
 
+- Fixed: after a switch in the modules window, Backspace and Ctrl+A did not
+  reach the search box, so a new search was added to the old one.
+- DIALMENU was operated on real Windows for the first time (Windows Server
+  2025): the marks, a new page and a save, with a stand-in for the database
+  engine. That is how this fault was found.
+
+## v2.0.15 (2026-12-24) Marks what must stay on
+
 New
 - Every module is marked: Core (part of the BBS itself), Careful (something
   stops working or gets less safe without it) or Stock (came with the BBS).
