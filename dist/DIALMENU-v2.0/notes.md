@@ -16,6 +16,12 @@ New
     screens.
   - Undo and redo, up to 200 changes. Search, and tooltips on everything.
   - Problems are listed as you work; double-click one to go to it.
+- A live preview beside the page shows what callers will see, updated with
+  every letter you type and while you drag. Changed lines light up. Click an
+  option in it to walk through the BBS as a caller does, or turn on No keys
+  to see what a caller without keys gets. Your own ANSI screens and text
+  files are shown too. A menu with the BBS's own display is a close likeness;
+  the preview says so.
 - Turn modules on or off (Ctrl+T), in place of the BBS's own WGSDMOD. Every
   module has a switch. DIALMENU warns first when a menu or another module
   still needs the module, turns on what a module needs along with it, and

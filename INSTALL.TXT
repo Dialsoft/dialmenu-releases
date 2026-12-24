@@ -19,6 +19,14 @@ New to this?
   menu, show a file, move, change or remove something, turn a module on or
   off, repair problems.
 
+What callers see, live
+  Beside the page is a live preview: the menu as it looks on a caller's
+  screen, updated with every letter you type and while you drag. Click an
+  option in it to go where it leads. No keys shows what a caller without any
+  keys gets. Your own ANSI screens and text files show as well. A menu with
+  the BBS's own display is a close likeness, not an exact copy. Ctrl+L hides
+  or shows it.
+
 Turn modules on or off
   Press On or off above the list of modules (Ctrl+T), with the BBS shut down.
   It works at once, without Save. DIALMENU warns first when menus or other
@@ -27,8 +35,8 @@ Turn modules on or off
 
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;
-  the selected page is in the middle, where every field can be changed. The
-  list on the right has every installed module and the menus it is on: drag
+  the selected page is beside it, where every field can be changed. The
+  list on the far right has every installed module and the menus it is on: drag
   one to the exact place on a menu where callers should see it. Pages and
   options move the same way. Problems show at the bottom as you work. Nothing
   is written until you press Save. DIALMENU keeps a numbered copy of the
