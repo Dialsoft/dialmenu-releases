@@ -1,4 +1,4 @@
-DIALMENU v2.0.16 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.0.17 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -26,6 +26,13 @@ What callers see, live
   keys gets. Your own ANSI screens and text files show as well. A menu with
   the BBS's own display is a close likeness, not an exact copy. Ctrl+L hides
   or shows it.
+
+Show the world map to RIP callers
+  The stock RIP screens need three picture files that callers may not have.
+  Tools, World map on the RIP welcome screen, lets the BBS draw the map
+  instead, with the BBS shut down. The same button takes it out again. Only
+  the two welcome screens in WGSMAJOR.MSG change, and a copy is kept in
+  DIALMENU\REVISIONS. This is what DIALICON does, so you don't need both.
 
 Turn modules on or off
   Press On or off above the list of modules (Ctrl+T), with the BBS shut down.
@@ -137,6 +144,8 @@ TESTING
   file. Another test lets DIALMENU update itself from a test server, and
   proves that it refuses an installer that is not the published one.
   The engine and Windows' list of programs in these tests are stand-ins.
+  Saving was also tested once with the real database engine, on Windows 11
+  and a copy of a real BBS folder (tests/test_real.c).
 
 SOURCES
   - MBBS v10 module SDK and Developer's Guide (TheMajorBBS on GitHub,
@@ -152,6 +161,9 @@ SOURCES
     and the test databases in tests/fixtures.
   - Novell, "NetWare 4.11: Btrieve Installation and Operation", p. 261
     (the gap Btrieve 6 leaves before PAT page 31).
+  - RIPscrip Graphics Protocol 1.54 (TeleGrafix), and the Developer's Guide
+    on CNF options, for the world map on the RIP welcome screen. Coast
+    lines: Natural Earth, 1:110m land (public domain).
   - Microsoft Learn, for the Win32 calls used.
 
 CREDITS

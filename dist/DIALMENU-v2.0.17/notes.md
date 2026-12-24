@@ -1,4 +1,18 @@
 
+- New: Tools, World map on the RIP welcome screen. The stock RIP screens show
+  a world map from picture files that callers must have themselves. DIALMENU
+  can have the welcome screen draw the map, so every RIP caller sees it, and
+  can take it out again. It offers this once by itself.
+- This is DIALICON 1.1.1 built in, with the same drawing. A map that DIALICON
+  put in is recognized and never put in twice.
+- Only the two RIP welcome screens in WGSMAJOR.MSG change, only while the BBS
+  is shut down, and a copy is kept in DIALMENU\REVISIONS first.
+- Tested with the real database engine for the first time, on Windows 11 and
+  a copy of a real BBS folder: 13 saves, a restore, a module switch and the
+  map. Every save read back right, and no engine stayed behind.
+
+## v2.0.16 (2026-12-24) Tested on real Windows
+
 - Fixed: after a switch in the modules window, Backspace and Ctrl+A did not
   reach the search box, so a new search was added to the old one.
 - DIALMENU was operated on real Windows for the first time (Windows Server
