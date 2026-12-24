@@ -31,6 +31,9 @@ New
 - Revisions: DIALMENU keeps WGSMENU2.DAT as a numbered copy in
   DIALMENU\REVISIONS when you open it, before any editing, and before each
   save. File, Revisions lists them and brings any of them back.
+- The installer puts DIALMENU on the desktop and makes a Dialsoft group in the
+  Start menu, with DIALMENU, its manual and the uninstaller. Uninstalling
+  takes them away again.
 - A new manual (PDF, F1 in the program).
 
 Changed

@@ -9,6 +9,8 @@ DIALEDIT.EXE; it is now part of DIALMENU, and the installer removes it.
 Setup
   Run DIALMENU-vX.Y-Setup.exe, or unzip everything into
   C:\BBSV10\DIALMENU\
+  The installer also puts DIALMENU on the desktop and makes a Dialsoft group
+  in the Start menu with DIALMENU, its manual and the uninstaller.
 
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;
