@@ -25,16 +25,16 @@ Edit the menu tree
   not right. DIALMENU-Manual.pdf (or F1) explains every field and command.
 
 If the menu tree is in use
-  The message names the program that has WGSMENU2.DAT open. If it is the BBS's
-  database engine (W32MKDE.EXE), left behind by the BBS or a utility, one
-  click closes it and carries on with your save. DIALMENU closes nothing
-  while a BBS is running on this PC, or while another program is using the
-  engine. Tools, What is using the menu tree? shows the same at any time.
+  The message names the program that has WGSMENU2.DAT open. If it is a program
+  from the BBS folder, one click closes it and carries on with your save.
+  A database engine (W32MKDE.EXE) that nothing uses is closed without asking,
+  after a save and when you close DIALMENU too. DIALMENU closes nothing while
+  a BBS is running on this PC, and never an engine in use. Tools, What is using the menu tree? shows the same at any time.
 
 If the BBS stops with BTRIEVE OPEN ERROR 20
   A database engine (W32MKDE.EXE) was left running that the BBS cannot talk
-  to. With the BBS closed, choose Tools, What is using the menu tree? and let
-  DIALMENU close it, then start the BBS. If it still happens, start the BBS
+  to. With the BBS closed, start DIALMENU and close it again, which closes
+  that engine, then start the BBS. If it still happens, start the BBS
   (WGSAPPGO.EXE) with Run as administrator.
 
 Updates

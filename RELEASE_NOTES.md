@@ -29,15 +29,16 @@ New
 - Saving is careful: it refuses while the BBS runs, writes only the pages you
   changed through the BBS's own database engine, reads everything back, and
   restores the old file if anything is off.
-- When another program has the menu tree open, DIALMENU names it. If it is the
-  BBS's database engine (W32MKDE.EXE) left behind, or a program from the BBS
-  folder, one click closes it and carries on with the save. DIALMENU closes
-  nothing while a BBS is running on the PC. Tools, What is using the menu
-  tree? shows the same at any time.
-- A save leaves no database engine running. Early copies of v2.0 could leave
-  W32MKDE.EXE behind with administrator rights, and a BBS started without
-  those can then stop with BTRIEVE OPEN ERROR 20. DIALMENU now closes the
-  engine it started, and offers to close an idle one it finds.
+- When another program has the menu tree open, DIALMENU names it. If it is a
+  program from the BBS folder, one click closes it and carries on with the
+  save. Tools, What is using the menu tree? shows the same at any time.
+- DIALMENU takes the BBS's database engine (W32MKDE.EXE) with it: an engine
+  that nothing uses is closed without asking after a save, when it keeps the
+  menu tree from being opened, and when you close DIALMENU. Left behind, it
+  can stop the next BBS start with BTRIEVE OPEN ERROR 20. Nothing is closed
+  while a BBS is running on the PC or another program is using the engine.
+- Fewer clicks: a good save shows in the bar at the bottom instead of in a
+  message, and closing with unsaved changes asks one question.
 - DIALMENU keeps itself up to date: it looks for a new version when it starts,
   asks you, then downloads it, checks that it is the file Dialsoft published,
   installs it and opens again. Help, Check for updates looks right away; the
