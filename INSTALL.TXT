@@ -1,4 +1,4 @@
-DIALMENU v2.0.14 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.0.15 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -33,6 +33,9 @@ Turn modules on or off
   It works at once, without Save. DIALMENU warns first when menus or other
   modules still need the module. It does what the BBS's own WGSDMOD does:
   it renames the module's .MDF file to .DMD, or back.
+  Marks: Core (lock) is part of the BBS itself and stays on; Careful (warning
+  sign) means something else stops working, and the reason is shown; Stock
+  came with the BBS and can go if you do not use it.
 
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;
@@ -49,16 +52,18 @@ Edit the menu tree
 If the menu tree is in use
   The message names the program that has WGSMENU2.DAT open. If it is a program
   from the BBS folder, one click closes it and carries on with your save.
-  A database engine (W32MKDE.EXE) that nothing uses is closed without asking,
-  after a save and when you close DIALMENU too. DIALMENU closes nothing while
-  a BBS is running on this PC, and never an engine in use. Tools, What is
+  A database engine (W32MKDE.EXE) that nothing uses is asked to close, after
+  a save and when you close DIALMENU too, and gets 45 seconds to do so. It is
+  forced only when you press the button for it, or when it still has the menu
+  file after a save. DIALMENU closes nothing while a BBS is running on this
+  PC, and never an engine in use. Tools, What is
   using the menu tree? shows the same at any time.
 
 If the BBS stops with BTRIEVE OPEN ERROR 20
-  A database engine (W32MKDE.EXE) was left running that the BBS cannot talk
-  to. With the BBS closed, start DIALMENU and close it again, which closes
-  that engine, then start the BBS. If it still happens, start the BBS
-  (WGSAPPGO.EXE) with Run as administrator.
+  The BBS cannot talk to its database engine (W32MKDE.EXE). Start the BBS
+  (WGSAPPGO.EXE, or its Start menu shortcut) with Run as administrator. If
+  you just closed the BBS or DIALMENU, wait a minute first, so that the old
+  engine can finish closing.
 
 Updates
   DIALMENU looks for a new version when it starts and asks before it installs

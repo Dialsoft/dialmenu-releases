@@ -1,4 +1,24 @@
 
+New
+- Every module is marked: Core (part of the BBS itself), Careful (something
+  stops working or gets less safe without it) or Stock (came with the BBS).
+  The reason is shown below the list. The lock and the warning sign are in
+  the Modules list of the main window too.
+- DIALMENU does not turn a Core module off, and asks before it turns off a
+  Careful one. Type core, careful or stock to see only those.
+- The marks come from what the modules say they need and from a new Major BBS
+  v10 install. A module that needs another without saying so can't be seen.
+
+Changed
+- DIALMENU no longer forces the database engine (W32MKDE.EXE) closed when you
+  close DIALMENU. Before, it did so after 2 seconds, but the engine needs
+  about half a minute to finish. It is now asked to go and gets 45 seconds. It
+  is forced only when you press the button for it, or when it still has the
+  menu file after a save.
+- The advice for Btrieve error 20 now starts with Run as administrator.
+
+## v2.0.14 (2026-12-24) Module count in the footer bar
+
 - The bar at the bottom of the window shows how many modules are active and
   how many are inactive, and follows every switch. Click it to turn modules
   on or off.
