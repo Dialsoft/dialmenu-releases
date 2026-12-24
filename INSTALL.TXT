@@ -31,6 +31,12 @@ If the menu tree is in use
   while a BBS is running on this PC, or while another program is using the
   engine. Tools, What is using the menu tree? shows the same at any time.
 
+If the BBS stops with BTRIEVE OPEN ERROR 20
+  A database engine (W32MKDE.EXE) was left running that the BBS cannot talk
+  to. With the BBS closed, choose Tools, What is using the menu tree? and let
+  DIALMENU close it, then start the BBS. If it still happens, start the BBS
+  (WGSAPPGO.EXE) with Run as administrator.
+
 Updates
   DIALMENU looks for a new version when it starts and asks before it installs
   one. Help, Check for updates looks right away, and Help, Check when

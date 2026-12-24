@@ -24,6 +24,10 @@ New
   folder, one click closes it and carries on with the save. DIALMENU closes
   nothing while a BBS is running on the PC. Tools, What is using the menu
   tree? shows the same at any time.
+- A save leaves no database engine running. Early copies of v2.0 could leave
+  W32MKDE.EXE behind with administrator rights, and a BBS started without
+  those can then stop with BTRIEVE OPEN ERROR 20. DIALMENU now closes the
+  engine it started, and offers to close an idle one it finds.
 - DIALMENU keeps itself up to date: it looks for a new version when it starts,
   asks you, then downloads it, checks that it is the file Dialsoft published,
   installs it and opens again. Help, Check for updates looks right away; the
@@ -61,7 +65,7 @@ Testing
   BBS runs. A program holding the file is named, closed and the save carries
   on. Windows' own list of which programs have a file open was played by a
   stand-in.
-- 30 checks on what DIALMENU may close, with real processes.
+- 48 checks on what DIALMENU may close and leave running, with real processes.
 - A full update from a test server, and a refused update when the download is
   not the published file.
 - The save with the real database engine, closing it, and the update have not
