@@ -23,9 +23,17 @@ Edit the menu tree
   not right. DIALMENU-Manual.pdf (or F1) explains every field and command.
 
 If the menu tree is in use
-  The message names the program that has WGSMENU2.DAT open and says what to
-  do. Close it and choose Retry. Tools, What is using the menu tree? shows
-  the same at any time.
+  The message names the program that has WGSMENU2.DAT open. If it is the BBS's
+  database engine (W32MKDE.EXE), left behind by the BBS or a utility, one
+  click closes it and carries on with your save. DIALMENU closes nothing
+  while a BBS is running on this PC, or while another program is using the
+  engine. Tools, What is using the menu tree? shows the same at any time.
+
+Updates
+  DIALMENU looks for a new version when it starts and asks before it installs
+  one. Help, Check for updates looks right away, and Help, Check when
+  DIALMENU starts turns the automatic check off. It downloads one small file
+  from Dialsoft's page on GitHub and sends nothing about your BBS.
 
 Check the menu tree
   Press Full check (F9). It reads the saved menu tree (WGSMENU2.DAT) and
@@ -89,7 +97,9 @@ TESTING
   and make the database engine fail in every way a save can go wrong; the
   file must come back byte for byte each time. The window itself is then
   operated by mouse and keyboard under Wine: drag a module, add a page,
-  save, and be refused while the BBS runs or another program has the file.
+  save, be refused while the BBS runs, and close the program that holds the
+  file. Another test lets DIALMENU update itself from a test server, and
+  proves that it refuses an installer that is not the published one.
   The engine and Windows' list of programs in these tests are stand-ins.
 
 SOURCES

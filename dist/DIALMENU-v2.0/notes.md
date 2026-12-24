@@ -12,14 +12,22 @@ New
   - Add page makes the page and its menu option in one window, and suggests
     a name, a text and a free letter.
   - Renaming or deleting a page brings every menu option along.
+  - A clean, modern look: cards, icons, clear colors, sharp on high-DPI
+    screens.
   - Undo and redo, up to 200 changes. Search, and tooltips on everything.
   - Problems are listed as you work; double-click one to go to it.
 - Saving is careful: it refuses while the BBS runs, writes only the pages you
   changed through the BBS's own database engine, reads everything back, and
   restores the old file if anything is off.
-- When another program has the menu tree open, DIALMENU names it, shows where
-  it is, says what to do, and offers Retry. Tools, What is using the menu
+- When another program has the menu tree open, DIALMENU names it. If it is the
+  BBS's database engine (W32MKDE.EXE) left behind, or a program from the BBS
+  folder, one click closes it and carries on with the save. DIALMENU closes
+  nothing while a BBS is running on the PC. Tools, What is using the menu
   tree? shows the same at any time.
+- DIALMENU keeps itself up to date: it looks for a new version when it starts,
+  asks you, then downloads it, checks that it is the file Dialsoft published,
+  installs it and opens again. Help, Check for updates looks right away; the
+  check at the start can be turned off there.
 - Revisions: DIALMENU keeps WGSMENU2.DAT as a numbered copy in
   DIALMENU\REVISIONS when you open it, before any editing, and before each
   save. File, Revisions lists them and brings any of them back.
@@ -47,6 +55,12 @@ Testing
 - The window operated by mouse and keyboard under Wine: drag a module to a
   place on the main menu, check the order, add a page, save, compare
   the revisions, run the full check on the result, and be refused while the
-  BBS runs and while another program has the file. Windows' own list of
-  which programs have a file open was played by a stand-in.
+  BBS runs. A program holding the file is named, closed and the save carries
+  on. Windows' own list of which programs have a file open was played by a
+  stand-in.
+- 30 checks on what DIALMENU may close, with real processes.
+- A full update from a test server, and a refused update when the download is
+  not the published file.
+- The save with the real database engine, closing it, and the update have not
+  been tried on real Windows yet; the tests run under Wine.
 

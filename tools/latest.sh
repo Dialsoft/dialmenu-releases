@@ -10,6 +10,8 @@
 # so v0.16 beats v0.9). The date comes from that version's heading in
 # RELEASE_NOTES.md ("## v0.16 (2026-12-20) ..."), the description from its
 # first "> " line.
+# DIALMENU itself (v2.0 and newer) reads the version, setup, setup_size and
+# setup_sha256 to update itself, and runs the installer only if both match.
 # By Marc (Dialsoft) and Claude (Anthropic AI).
 # ---------------------------------------------------------------------------
 set -e
@@ -30,6 +32,7 @@ cat > latest.json <<JSON
   "published": "$DATE",
   "setup": "$U/$TAG-Setup.exe",
   "setup_size": $(wc -c < "$D/$TAG-Setup.exe"),
+  "setup_sha256": "$(sha256sum "$D/$TAG-Setup.exe" | cut -c1-64)",
   "zip": "$U/$TAG.zip",
   "zip_size": $(wc -c < "$D/$TAG.zip"),
   "release": "https://github.com/$REPO/releases/tag/$TAG",
