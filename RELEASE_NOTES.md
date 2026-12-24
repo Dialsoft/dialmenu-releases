@@ -26,6 +26,13 @@ New
     screens.
   - Undo and redo, up to 200 changes. Search, and tooltips on everything.
   - Problems are listed as you work; double-click one to go to it.
+- A guided tour explains what a menu tree is and what each part of the window
+  does. It opens by itself the first time; Help, Take the tour shows it again.
+- A step-by-step wizard for people who don't edit menu trees every day. It
+  puts a module on a menu, makes a menu, shows a file, moves, changes or
+  removes an option, and explains and repairs problems. It shows the menu as
+  callers will see it before anything changes, and one Undo takes back a
+  whole job.
 - Saving is careful: it refuses while the BBS runs, writes only the pages you
   changed through the BBS's own database engine, reads everything back, and
   restores the old file if anything is off.

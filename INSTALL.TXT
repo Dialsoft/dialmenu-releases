@@ -12,6 +12,12 @@ Setup
   The installer also puts DIALMENU on the desktop and makes a Dialsoft group
   in the Start menu with DIALMENU, its manual and the uninstaller.
 
+New to this?
+  The first time DIALMENU starts, a short tour explains the menu tree and the
+  window (later: Help, Take the tour). The Wizard button asks one question at
+  a time and does the common jobs with you: put a module on a menu, make a
+  menu, show a file, move, change or remove something, repair problems.
+
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;
   the selected page is in the middle, where every field can be changed. The
@@ -29,7 +35,8 @@ If the menu tree is in use
   from the BBS folder, one click closes it and carries on with your save.
   A database engine (W32MKDE.EXE) that nothing uses is closed without asking,
   after a save and when you close DIALMENU too. DIALMENU closes nothing while
-  a BBS is running on this PC, and never an engine in use. Tools, What is using the menu tree? shows the same at any time.
+  a BBS is running on this PC, and never an engine in use. Tools, What is
+  using the menu tree? shows the same at any time.
 
 If the BBS stops with BTRIEVE OPEN ERROR 20
   A database engine (W32MKDE.EXE) was left running that the BBS cannot talk
