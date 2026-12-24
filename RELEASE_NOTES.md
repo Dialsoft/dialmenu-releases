@@ -12,10 +12,13 @@ and is shipped inside the package as DIALMENU.RLN.
 New
 - DIALEDIT.EXE edits the menu tree in a normal Windows window while the BBS
   is shut down, in place of the text-mode editor that comes with the BBS.
-  - The whole tree on the left, the selected page on the right. Change any
+  - The whole tree on the left, the selected page beside it. Change any
     field right there: name, type, title, module, command, file, screen,
     /GO, keys.
-  - Drag a page to another menu to move it, or hold Ctrl to show it on both.
+  - A list of every installed module, with the menus each one is on. Drag a
+    module to the exact place on a menu where callers should see it.
+  - Drag pages and options the same way, to another menu or to another place
+    on the same one. Hold Ctrl to show a page on both menus.
   - Add page makes the page and its menu option in one window, and suggests
     a name, a text and a free letter.
   - Renaming or deleting a page brings every menu option along.
@@ -37,10 +40,11 @@ Good to know
 - The checker, DIALMENU.EXE, works as before and is still read-only.
 
 Testing
-- About 44,000 checks on the data, load and save code, including every way
+- About 51,000 checks on the data, load and save code, including every way
   the engine can fail during a save (the file must come back byte for byte),
   3,000 random edits and 400 damaged files, with memory error checking on.
-- DIALEDIT.EXE operated by keyboard under Wine: add a page, save, compare
+- DIALEDIT.EXE operated by mouse and keyboard under Wine: drag a module to a
+  place on the main menu, check the order, add a page, save, compare
   the revisions, check the result with DIALMENU, and refuse while the BBS runs.
 
 ## v1.0 (2026-12-21) First release

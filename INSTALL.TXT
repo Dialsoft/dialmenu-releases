@@ -15,8 +15,10 @@ Setup
 
 Edit the menu tree (DIALEDIT)
   Shut the BBS down and double-click DIALEDIT.EXE. The tree is on the left;
-  the selected page is on the right, where every field can be changed. Drag
-  pages from menu to menu. Problems show at the bottom as you work. Nothing
+  the selected page is in the middle, where every field can be changed. The
+  list on the right has every installed module and the menus it is on: drag
+  one to the exact place on a menu where callers should see it. Pages and
+  options move the same way. Problems show at the bottom as you work. Nothing
   is written until you press Save. DIALEDIT keeps a numbered copy of the
   tree in DIALMENU\REVISIONS when you open it and before each save (File,
   Revisions brings one back). It writes through the BBS's own database engine, reads
