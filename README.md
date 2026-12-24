@@ -1,9 +1,9 @@
 # DIALMENU downloads
 
-Menu tree checker: finds broken links, missing modules and files, and dead ends in the BBS menu tree
+Menu tree editor and checker: edits the BBS menu tree in a Windows program while the BBS is down, and finds broken links, missing modules and files, and dead ends in the BBS menu tree
 
 A tool for The Major BBS / Worldgroup **v10**, by Marc (Dialsoft) and Claude (Anthropic AI).
-Every file it installs is prefixed `DIAL`; the installer works only inside your BBS folder (default `C:\BBSV10`) and comes with an uninstaller. DIALMENU only reads your BBS files; it never changes them.
+Every file it installs is prefixed `DIAL`; the installer works only inside your BBS folder (default `C:\BBSV10`) and comes with an uninstaller. The checker, DIALMENU, only reads your BBS files. The editor, DIALEDIT, changes the menu tree when you press Save, and makes a backup first.
 
 ## Download
 

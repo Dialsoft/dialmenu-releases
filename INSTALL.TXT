@@ -1,15 +1,28 @@
-DIALMENU v1.0 - menu tree checker for Worldgroup / MBBS v10
-===========================================================
+DIALMENU v2.0 - menu tree editor and checker for Worldgroup / MBBS v10
+======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
-Nothing to install. DIALMENU.EXE is a single program that only uses
-files already built into Windows. It only READS your BBS files and never
-changes them, so the BBS can stay up while it runs.
+Two programs, both using only files already built into Windows:
+
+  DIALEDIT.EXE   the menu tree editor. Use it with the BBS shut down, in
+                 place of the text-mode editor that comes with the BBS.
+  DIALMENU.EXE   the checker. It only READS your BBS files and never
+                 changes them, so the BBS can stay up while it runs.
 
 Setup
-  Run DIALMENU-vX.Y-Setup.exe, or copy DIALMENU.EXE into C:\BBSV10\DIALMENU\
+  Run DIALMENU-vX.Y-Setup.exe, or unzip everything into
+  C:\BBSV10\DIALMENU\
 
-Use
+Edit the menu tree (DIALEDIT)
+  Shut the BBS down and double-click DIALEDIT.EXE. The tree is on the left;
+  the selected page is on the right, where every field can be changed. Drag
+  pages from menu to menu. Problems show at the bottom as you work. Nothing
+  is written until you press Save. DIALEDIT then makes a backup in
+  DIALMENU\BACKUP, writes through the BBS's own database engine, reads
+  everything back, and restores the old file if anything is not right.
+  DIALEDIT-Manual.pdf (or F1) explains every field and command.
+
+Check the menu tree (DIALMENU)
   Double-click DIALMENU.EXE. It reads the menu tree (..\WGSMENU2.DAT) and
   every module definition file (..\*.MDF and disabled ..\*.DMD), checks
   them, and opens the report DIALMENU.HTM in your browser. Run it after
@@ -36,7 +49,12 @@ What it checks
   heading, page name or value in the report for more detail.
 
 Files (all in C:\BBSV10\DIALMENU)
-  DIALMENU.EXE   the program
+  DIALEDIT.EXE   the editor
+  DIALEDIT-Manual.pdf   its manual
+  DIALEDIT.LOG   what DIALEDIT changed and when
+  DIALEDIT.INI   its settings
+  BACKUP\        the menu tree as it was before each save
+  DIALMENU.EXE   the checker
   DIALMENU.HTM   the report it writes: findings, both menu trees as an
                  outline, and a table of every module
   DIALMENU.TXT   the findings as plain text, to send to someone for help
@@ -49,8 +67,6 @@ Optional, from a command prompt
   DIALMENU /DUMP                  also list every page and option on screen
   Exit code: 0 = no errors, 1 = errors found, 2 = menu file unreadable.
 
-src\DIALMENU.C and src\BTRREAD.C are the source code, kept for the record.
-
 TESTING
   Every build runs an automatic test suite first (tests/run_tests.sh) and
   stops if anything fails. It reads four real Btrieve 5 and 6 databases
@@ -62,6 +78,11 @@ TESTING
   unchanged afterward. The tests run with AddressSanitizer and
   UndefinedBehaviorSanitizer, which catch memory errors. The Windows EXE
   is also run under Wine against a fake C:\BBSV10.
+  For DIALEDIT, about 44,000 more checks edit the stock menu tree, save it,
+  and make the database engine fail in every way a save can go wrong; the
+  file must come back byte for byte each time. The window itself is then
+  operated by keyboard under Wine: add a page, save, and be refused while
+  the BBS runs. The engine in these tests is a stand-in.
 
 SOURCES
   - MBBS v10 module SDK and Developer's Guide (TheMajorBBS on GitHub,
