@@ -16,7 +16,14 @@ New to this?
   The first time DIALMENU starts, a short tour explains the menu tree and the
   window (later: Help, Take the tour). The Wizard button asks one question at
   a time and does the common jobs with you: put a module on a menu, make a
-  menu, show a file, move, change or remove something, repair problems.
+  menu, show a file, move, change or remove something, turn a module on or
+  off, repair problems.
+
+Turn modules on or off
+  Press On or off above the list of modules (Ctrl+T), with the BBS shut down.
+  It works at once, without Save. DIALMENU warns first when menus or other
+  modules still need the module. It does what the BBS's own WGSDMOD does:
+  it renames the module's .MDF file to .DMD, or back.
 
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;

@@ -16,6 +16,10 @@ New
     screens.
   - Undo and redo, up to 200 changes. Search, and tooltips on everything.
   - Problems are listed as you work; double-click one to go to it.
+- Turn modules on or off (Ctrl+T), in place of the BBS's own WGSDMOD. Every
+  module has a switch. DIALMENU warns first when a menu or another module
+  still needs the module, turns on what a module needs along with it, and
+  switches nothing while the BBS runs.
 - A guided tour explains what a menu tree is and what each part of the window
   does. It opens by itself the first time; Help, Take the tour shows it again.
 - A step-by-step wizard for people who don't edit menu trees every day. It
