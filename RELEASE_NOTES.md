@@ -7,6 +7,35 @@
 Newest first. Versions are X.Y.Z: Z is the revision, one higher for every build
 that is handed out. These notes are shipped inside the package as DIALMENU.RLN.
 
+## v2.0.18 (2026-12-25) One look, one order of steps
+
+Changed
+- Every field, list and button now has the same height, and every window the
+  same margins, headline and button places. The page form stands in two equal
+  columns, and the windows are drawn from one table of sizes.
+- One order everywhere: what it is, where it goes, the text on the menu, the
+  letter, the key, and what callers without the key see. The page form, the
+  Add and option windows and the wizard use the same words for them.
+- Buttons say what they do: Save and Don't save, Delete page, Turn off. There
+  are no Yes and No questions left. For anything risky, Enter means Cancel.
+- Opening, reloading, restoring or closing with changes always asks the same
+  question: Save, Don't save or Cancel.
+- A new option comes with a letter that fits its text and is free.
+- The wizard asks what callers without the key see, with all three choices.
+- At the first start the tour comes first, then the offer of the world map.
+
+Fixed
+- The wizard could change what callers without the key see for an option that
+  was only being reworded.
+- The problems list got a second scroll bar, sideways, when it filled up.
+- In the modules window, the note about the last switch stayed below the list
+  when you searched for another module.
+- Making the window smaller left bits of the live preview on the page form.
+
+For developers
+- Every function in the source has a note, and DIALMENU.C and SKIN.H explain
+  how to add a window that looks and works like the rest.
+
 ## v2.0.17 (2026-12-24) World map for RIP callers
 
 - New: Tools, World map on the RIP welcome screen. The stock RIP screens show
