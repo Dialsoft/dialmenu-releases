@@ -7,6 +7,40 @@
 Newest first. Versions are X.Y.Z: Z is the revision, one higher for every build
 that is handed out. These notes are shipped inside the package as DIALMENU.RLN.
 
+## v2.1.1 (2026-12-25) Colors, motion, and tooltips that help
+
+New
+- Look, on the toolbar (Ctrl+K). Eight color themes: Daylight, Midnight,
+  Phosphor, Amber, Arcade, Sysop Blue, Sunset and Bubblegum, or follow the
+  light or dark setting of Windows. Everything in this window works at once,
+  and every effect below can be switched off or set there.
+- The live preview types itself in like text over a modem, from 1200 bps to
+  56k, with a blinking cursor and the look of an old monitor. While you edit
+  it still follows at once, and lines that changed fade out softly.
+- Module pages get a title card in the preview in place of an empty screen.
+- Five modem lamps at the bottom right. MR: a menu tree is open. CD: the BBS
+  is running. RD: the preview is reading. SD: changes to save. ER: problems.
+  Click SD to save and ER to go to the next problem.
+- How callers get here: module and file pages show the keys that lead there
+  from TOP, pressed one after the other, and the /GO command.
+- Page names decode out of line noise, every toolbar icon moves in its own
+  way, switches slide, the Save button gleams while there is something to
+  save, and a new or changed option lights up in the list.
+- ANSI confetti after a save, and when the last problem is gone.
+- New tooltips with a headline and the keys to press. Hold the mouse over a
+  page, an option, a module or a problem to read about that one. A button
+  that is gray says why it is gray.
+
+Changed
+- The headings Options, Modules and Problems stand on one line with the
+  buttons beside them.
+- Motion follows "Show animations in Windows" until you choose otherwise.
+  In the background everything slows down to one step a second.
+
+Good to know
+- Messages, the About window and Windows' own file window keep their light
+  colors in the dark themes.
+
 ## v2.0.18 (2026-12-25) One look, one order of steps
 
 Changed
