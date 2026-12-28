@@ -1,4 +1,4 @@
-DIALMENU v2.2.1 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.2.2 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
