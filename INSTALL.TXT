@@ -1,4 +1,4 @@
-DIALMENU v2.2.2 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.2.3 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -39,6 +39,10 @@ Make it yours
   Look on the toolbar (Ctrl+K) has eight color themes, light and dark, and
   sets what moves, how fast the preview types, and how much the tooltips say.
   It works at once. On a slow remote connection set Motion to Off.
+
+Show the whole menu when callers come back
+  Tools, Whole menu when callers come back, turns the BBS's own setting SHORTM
+  on or off. Shut the BBS down first; it works from its next start.
 
 Show the world map to RIP callers
   The stock RIP screens need three picture files that callers may not have.
