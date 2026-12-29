@@ -1,15 +1,15 @@
 {
   "name": "DIALMENU",
   "description": "Menu tree editor and checker: edits the menu tree offline, finds broken links, missing modules and files, and dead ends in the BBS menu tree",
-  "version": "2.5.1",
-  "tag": "DIALMENU-v2.5.1",
+  "version": "2.5.2",
+  "tag": "DIALMENU-v2.5.2",
   "published": "2026-12-29",
-  "setup": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v2.5.1/DIALMENU-v2.5.1-Setup.exe",
-  "setup_size": 2524636,
-  "setup_sha256": "42e00e8c1652a7a592534904e2c15d464e8d7bfeb29d2c69c5efe79dfde8ca86",
-  "zip": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v2.5.1/DIALMENU-v2.5.1.zip",
-  "zip_size": 2322167,
-  "release": "https://github.com/Dialsoft/dialmenu-releases/releases/tag/DIALMENU-v2.5.1",
+  "setup": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v2.5.2/DIALMENU-v2.5.2-Setup.exe",
+  "setup_size": 2526000,
+  "setup_sha256": "e61e72c6394fe9d2c513dc807bc165039638cc202d8750a38cf2fbce3a6692df",
+  "zip": "https://github.com/Dialsoft/dialmenu-releases/releases/download/DIALMENU-v2.5.2/DIALMENU-v2.5.2.zip",
+  "zip_size": 2323508,
+  "release": "https://github.com/Dialsoft/dialmenu-releases/releases/tag/DIALMENU-v2.5.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialmenu-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialmenu-releases/main/INSTALL.TXT"
 }
