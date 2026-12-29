@@ -1,4 +1,4 @@
-DIALMENU v2.4.1 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.5.1 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -28,8 +28,9 @@ What callers see, live
   or shows it.
 
 One look for all your menus
-  Menu theme on the toolbar (Ctrl+H) has 13 themes. Pick one, and DIALMENU
-  draws the .IBM, .ANS, .ASC and .RIP screens of TOP and every other menu, with
+  Menu theme on the toolbar (Ctrl+H) has 50 themes, from Biking and Beer to
+  Tech support and Politics. Pick one, or type what your BBS is about to find
+  it, and DIALMENU draws the .IBM, .ANS, .ASC and .RIP screens of TOP and every other menu, with
   the options each menu really has, and draws them again when a menu changes.
   The look is in one file, DIALTHEM\DIALTHEM.CSS, that works like CSS on a
   website. Everything is in the folder DIALTHEM; your own screens are never
