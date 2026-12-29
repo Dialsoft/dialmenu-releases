@@ -1,4 +1,4 @@
-DIALMENU v2.5.2 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.6.1 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -48,6 +48,15 @@ Make it yours
   Look on the toolbar (Ctrl+K) has eight color themes, light and dark, and
   sets what moves, how fast the preview types, and how much the tooltips say.
   It works at once. On a slow remote connection set Motion to Off.
+
+Change the menus while the BBS runs
+  Turn it on once: Tools, Edit while the BBS runs. DIALMENU puts a small module
+  in the BBS folder, DIALLIVE.DLL, which works from the next start of the BBS.
+  After that Save works while callers are online, and they get the new menu the
+  next time the BBS shows it. The BBS itself saves the pages. The line between
+  DIALMENU and the module is private to the PC, open to administrators and the
+  BBS's own account only, and nothing touches the memory of the BBS.
+  A module that wasn't loaded when the BBS started still needs a restart.
 
 Show the whole menu when callers come back
   Tools, Whole menu when callers come back, turns the BBS's own setting SHORTM
@@ -169,6 +178,10 @@ TESTING
   save, be refused while the BBS runs, and close the program that holds the
   file. Another test lets DIALMENU update itself from a test server, and
   proves that it refuses an installer that is not the published one.
+  Changing the menus while the BBS runs has tests of its own: the module works
+  in a stand-in BBS, gets 60,000 damaged and many hostile messages, and must
+  refuse them all without changing a page or harming the BBS; under Wine a
+  strange program must be turned away and a silent one put out.
   The engine and Windows' list of programs in these tests are stand-ins.
   Saving was also tested once with the real database engine, on Windows 11
   and a copy of a real BBS folder (tests/test_real.c).
