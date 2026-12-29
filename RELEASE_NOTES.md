@@ -7,6 +7,19 @@
 Newest first. Versions are X.Y.Z: Z is the revision, one higher for every build
 that is handed out. These notes are shipped inside the package as DIALMENU.RLN.
 
+## v2.5.2 (2026-12-29) No more database engine popups
+
+Fixed
+- Boxes titled "Microkernel Database Engine" that ask "Client(s) active -
+  Shutdown anyway ?" piled up while you worked in DIALMENU. DIALMENU asked the
+  BBS's database engine to close after a save, and again when you closed
+  DIALMENU. The engine still counted a program as connected, so it put up one
+  more box each time. DIALMENU no longer asks. It waits for the engine to close
+  by itself.
+- If the engine is still there 45 seconds after you close DIALMENU, you can now
+  close it with one button. Before, there was only a message to wait. DIALMENU
+  offers this only while no BBS and no other program is using the database.
+
 ## v2.5.1 (2026-12-29) 50 menu themes
 
 New
