@@ -1,4 +1,4 @@
-DIALMENU v2.2.3 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.3.1 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -34,6 +34,14 @@ One look for all your menus
   The look is in one file, DIALTHEM\DIALTHEM.CSS, that works like CSS on a
   website. Everything is in the folder DIALTHEM; your own screens are never
   written to, and Take it off all menus gives them back.
+
+Your logon screen
+  Logon on the toolbar (Ctrl+G) is the first screen that callers see, in the
+  look of your menus: the name of your BBS in large letters, your own words,
+  and a picture that moves until the caller types. DIALMENU puts a small
+  module for that in the BBS folder, DIALLOGN.DLL. Shut the BBS down the first
+  time. Bring the original back gives it the old texts again, letter for
+  letter.
 
 Make it yours
   Look on the toolbar (Ctrl+K) has eight color themes, light and dark, and
