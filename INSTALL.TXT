@@ -1,4 +1,4 @@
-DIALMENU v2.6.1 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.6.2 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -50,8 +50,9 @@ Make it yours
   It works at once. On a slow remote connection set Motion to Off.
 
 Change the menus while the BBS runs
-  Turn it on once: Tools, Edit while the BBS runs. DIALMENU puts a small module
-  in the BBS folder, DIALLIVE.DLL, which works from the next start of the BBS.
+  Set it up once: say yes when Setup or DIALMENU asks, or choose Tools, Edit
+  while the BBS runs. DIALMENU puts a small module in the BBS folder,
+  DIALLIVE.DLL. Restart the BBS once, and DIALMENU says when it is complete.
   After that Save works while callers are online, and they get the new menu the
   next time the BBS shows it. The BBS itself saves the pages. The line between
   DIALMENU and the module is private to the PC, open to administrators and the
@@ -116,7 +117,8 @@ Updates
 Check the menu tree
   Press Full check (F9). It reads the saved menu tree (WGSMENU2.DAT) and
   every module definition file (*.MDF and disabled *.DMD), and opens the
-  report DIALMENU.HTM in your browser. It only reads, so the BBS can be up.
+  report DIALMENU.HTM in your browser. It only reads. While the BBS is up it
+  needs live editing (see above), and leaves out the C/S menus.
   Run it after changing menus or installing or removing modules.
 
 What it checks
