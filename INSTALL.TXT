@@ -1,4 +1,4 @@
-DIALMENU v2.6.2 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.6.3 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -35,6 +35,11 @@ One look for all your menus
   The look is in one file, DIALTHEM\DIALTHEM.CSS, that works like CSS on a
   website. Everything is in the folder DIALTHEM; your own screens are never
   written to, and Take it off all menus gives them back.
+
+  An option that is hidden without its key is shown to callers who have the
+  key, and to nobody else. Say yes when DIALMENU offers it, or choose Tools,
+  Options for key holders. It puts a small module in the BBS folder,
+  DIALSHOW.DLL, and works after one restart of the BBS.
 
 Your logon screen
   Logon on the toolbar (Ctrl+G) is the first screen that callers see, in the
