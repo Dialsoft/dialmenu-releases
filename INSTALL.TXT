@@ -1,4 +1,4 @@
-DIALMENU v2.6.3 - menu tree editor and checker for Worldgroup / MBBS v10
+DIALMENU v2.7.1 - menu tree editor and checker for Worldgroup / MBBS v10
 ======================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -81,9 +81,18 @@ Turn modules on or off
   It works at once, without Save. DIALMENU warns first when menus or other
   modules still need the module. It does what the BBS's own WGSDMOD does:
   it renames the module's .MDF file to .DMD, or back.
-  Marks: Core (lock) is part of the BBS itself and stays on; Careful (warning
-  sign) means something else stops working, and the reason is shown; Stock
-  came with the BBS and can go if you do not use it.
+  Marks: Core (lock) is part of the BBS itself and stays on; Needed (lock)
+  means another module that is on can't do without it, so it stays on too;
+  Careful (warning sign) means something else stops working, and the reason is
+  shown; Stock came with the BBS and can go if you do not use it.
+
+Take a module offline, and bring it back
+  In the same window, with the BBS shut down, pick a module and press Take
+  offline. DIALMENU lists the module's files, also its settings and data. It
+  copies them to a .ZIP file in DIALMENU\ARCHIVE, checks the copy, and then
+  takes them out of the BBS folder. Restore brings the module back as it was.
+  Core and Needed modules can't be taken offline. While the BBS runs, with live
+  editing on, Out of service takes a module away from callers without a restart.
 
 Edit the menu tree
   Shut the BBS down and double-click DIALMENU.EXE. The tree is on the left;
